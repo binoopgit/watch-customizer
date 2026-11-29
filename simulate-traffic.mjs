@@ -28,6 +28,7 @@ await flagsmith.init({
   environmentID: ENV_KEY,
   identity: `sim_user_0_${Date.now()}`,
   enableEvents: true,
+  fetch: globalThis.fetch,
 });
 
 for (let i = 1; i <= TOTAL_USERS; i++) {
